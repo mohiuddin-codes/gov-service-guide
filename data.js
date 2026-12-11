@@ -7,14 +7,14 @@ const services = [
     name: "জন্মনিবন্ধন",
     summary: "অনলাইনে আবেদন করে জন্মসনদ নেওয়ার নিয়ম",
     keywords: "জন্ম সনদ birth certificate bdris",
-    portal: { label: "BDRIS পোর্টাল", url: "https://bdris.gov.bd/br/application" },
+    portal: { label: "BDRIS পোর্টাল", url: "https://bdris.gov.bd" },
     documents: [
       "কাগজপত্রের তালিকা আবেদনের ধরন অনুযায়ী আলাদা হয়",
       "অনলাইন ফর্ম পূরণের সময় পোর্টালে দেখানো তালিকা অনুসরণ করুন",
       "স্থায়ী ও বর্তমান ঠিকানার তথ্য হাতে রাখুন"
     ],
     steps: [
-      "bdris.gov.bd/br/application ওয়েবসাইটে যান",
+       "bdris.gov.bd ওয়েবসাইটে যান",
       "ফর্মের সব তথ্য সঠিকভাবে পূরণ করুন (স্থায়ী ও বর্তমান ঠিকানাসহ)",
       "আবেদন সাবমিট করুন",
       "আবেদনের প্রিন্ট কপি বের করুন",
