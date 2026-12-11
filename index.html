@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>সরকারি সেবার গাইড</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>সরকারি সেবার গাইড</h1>
+      <p class="lead">কোন কাজে কী কাগজ লাগে, কোথায় আবেদন করবেন, সহজ বাংলায়।</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- তালিকার পেজ -->
+    <section id="listView">
+      <label class="search" for="q">
+        <span>সেবা খুঁজুন</span>
+        <input id="q" type="search" placeholder="যেমন: পাসপোর্ট, এনআইডি, জন্ম">
+      </label>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>কিছু পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</p>
+    </section>
+
+    <!-- বিস্তারিত পেজ -->
+    <section id="detailView" hidden></section>
+
+    <p class="notice">
+      তথ্য বদলাতে পারে। আবেদনের আগে সরকারি ওয়েবসাইটে (<code>.gov.bd</code>) সর্বশেষ নিয়ম ও ফি দেখে নিন।
+      অচেনা সাইটে আপনার তথ্য দেবেন না।
+    </p>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
