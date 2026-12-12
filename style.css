@@ -43,3 +43,16 @@ body{margin:0;background:var(--bg);color:var(--ink);
 
 .notice{margin:30px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:14px}
 code{background:var(--green-soft);padding:1px 6px;border-radius:4px}
+
+/* AI চ্যাট */
+.chat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:24px}
+.chat h2{margin:0 0 2px;font-size:1.2rem;color:var(--green)}
+.hint{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.chat-log{display:flex;flex-direction:column;gap:8px;max-height:320px;overflow-y:auto;margin-bottom:10px}
+.msg{padding:9px 13px;border-radius:10px;max-width:90%;white-space:pre-wrap}
+.msg.user{align-self:flex-end;background:var(--green);color:#fff}
+.msg.bot{align-self:flex-start;background:var(--green-soft)}
+.chat-form{display:flex;gap:8px}
+.chat-form input{flex:1;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.chat-form .btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+.chat-form .btn:disabled{opacity:.6;cursor:wait}

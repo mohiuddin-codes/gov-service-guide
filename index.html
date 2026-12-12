@@ -19,6 +19,16 @@
   <main class="wrap">
     <!-- তালিকার পেজ -->
     <section id="listView">
+      <!-- AI চ্যাট -->
+      <div class="chat">
+        <h2>AI-কে জিজ্ঞেস করুন</h2>
+        <p class="hint">যেমন: "পাসপোর্ট করতে কী লাগে?" বা "জন্মনিবন্ধনের ধাপগুলো কী?"</p>
+        <div id="chatLog" class="chat-log" aria-live="polite"></div>
+        <form id="chatForm" class="chat-form">
+          <input id="chatInput" type="text" maxlength="300" placeholder="আপনার প্রশ্ন লিখুন" aria-label="আপনার প্রশ্ন">
+          <button id="chatSend" class="btn" type="submit">পাঠান</button>
+        </form>
+      </div>
       <label class="search" for="q">
         <span>সেবা খুঁজুন</span>
         <input id="q" type="search" placeholder="যেমন: পাসপোর্ট, এনআইডি, জন্ম">
@@ -38,5 +48,6 @@
 
   <script src="data.js"></script>
   <script src="app.js"></script>
+  <script src="chat.js"></script>
 </body>
 </html>
